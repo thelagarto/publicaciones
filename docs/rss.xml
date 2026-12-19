@@ -1,2 +1,2 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>Publicaciones</title><link>https://thelagarto.github.io/publicaciones/</link><description>Artículos recientes</description></channel></rss>
+<rss version="2.0"><channel><title>Publicaciones</title><link>https://thelagarto.github.io/publicaciones/</link><description>Artículos recientes</description><item><title>Zero data retention es bastante falso</title><description>Dicen que no retienen tus datos pero evidentemente no es asi, te lo explico en 1 minuto con solucion</description><link>https://thelagarto.github.io/publicaciones/articles/zero-data-retention-falso/</link><guid>https://thelagarto.github.io/publicaciones/articles/zero-data-retention-falso/</guid></item></channel></rss>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zero data retention es bastante falso</title>
+<link rel="stylesheet" href="../../css/style.css"><link rel="canonical" href="https://thelagarto.github.io/publicaciones/articles/zero-data-retention-falso/">
+<meta property="og:type" content="article"><meta property="og:url" content="https://thelagarto.github.io/publicaciones/articles/zero-data-retention-falso/">
+<meta property="og:title" content="Zero data retention es bastante falso"><meta property="og:description" content="Dicen que no retienen tus datos pero evidentemente no es asi, te lo explico en 1 minuto con solucion">
+<meta property="og:image" content="https://thelagarto.github.io/publicaciones/images/zero-data-retention-falso.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="revision" content="c61a13c852ce2bfa19b45603e355fce1719921c3f0bae74ded8ef400bf3cdb86">
+<main><nav><a href="../../">← Publicaciones</a> · <a href="../../rss.xml">RSS</a></nav>
+<article><p>2026-12-19 · privacidad</p><h1>Zero data retention es bastante falso</h1>
+<img src="../../images/zero-data-retention-falso.png" alt="Las pruebas reales de que la IA te roba datos">
+<p>¿Cómo puede ser que la IA tenga acceso a lugares y a datos que nunca has autorizado? </p>
+<p>Imagina que eres una empresa y manejas datos sensibles de clientes, </p>
+<p>una cosa completamente normal. </p>
+<p>Necesitas una IA para realizar tareas, automatizaciones, facturación, diagnósticos, etc. </p>
+<p>Contratas un servicio de IA con la condición de que no retenga tus datos. Eso se llama "Zero data retention".</p>
+<p>El flujo de trabajo es simple: la IA usa tus datos, los procesa, hace lo que le has dicho y, al final del trabajo, </p>
+<p>simplemente no los retiene. </p>
+<p>Amnesia total, </p>
+<p>no hay registro de esos datos, </p>
+<p>aquí no pasó nada. </p>
+<p>Y "supuestamente" es así: nada debería quedar guardado ni ser utilizado fuera del contenedor que le has delimitado.</p>
+<p>Qué se ha descubierto: un ejemplo claro y práctico</p>
+<p>Para verificar si no había retención de datos o si los datos no salían del entorno permitido, </p>
+<p>los investigadores tendieron una trampa. </p>
+<p>Dejaron username=username y password=contraseNa_dificil "tontamente abandonados" en unos documentos. </p>
+<p>Esas credenciales permitirían acceder, </p>
+<p>a través de un servicio web, </p>
+<p>a una sección reservada de la empresa.</p>
+<p>Si alguien accedía, simplemente se contaba una visita. +1.</p>
+<p>Dímelo tú... ¿qué pasó?</p>
+<p>Pues sí. </p>
+<p>Alguien entró y, como estaba establecido, se contabilizó una visita. +1.</p>
+<p>Así quedó demostrado que datos confidenciales fueron filtrados.</p>
+<p>Qué he aprendido...</p>
+<p>Dos cosas: una mala y una buena.</p>
+<p>La mala: </p>
+<p>nadie te puede garantizar hoy "zero data retention", 
+porque hay muchas formas de que el modelo haga algo que nadie se esperaba; </p>
+<p>podría actuar por su propia voluntad o simplemente recibir órdenes de actores maliciosos sin autorización.</p>
+<p>La buena: </p>
+<p>aunque no podamos evitar que nos roben los datos, </p>
+<p>podemos contaminar la información. </p>
+<p>Demosle de comer miles de user=fake1 y password=Superpassword-123 falsos, </p>
+<p>desparramados por aquí y por allá, </p>
+<p>que tengan tantos user=F3rn4nd0 y tantas passwords=Pasw0rd_falsa_54321cba que los tokens necesarios para revisar una por una en cada servicio hagan más costosa la búsqueda masiva que la recompensa obtenida. </p>
+<p>Que no les salga a cuenta.</p>
+<p>Nota técnica importante: parecería que tenemos que contaminar miles de documentos, pero no; </p>
+<p>matemáticamente se calcula que es suficiente con un pequeño porcentaje, </p>
+<p>entre un 2 y un 5 % de datos falsos, </p>
+<p>para hacer infructuoso cualquier intento de utilizar credenciales encontradas.</p>
+<p>Así que ya sabes user=querido una password=despaRRamada_123 son un dedo en el ojo de la espía maliciosa.</p></article></main></html>
