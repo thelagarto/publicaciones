@@ -4,19 +4,19 @@
 ```text
 Estadísticas de publicación
 
-📚 Artículos publicados    4
-📝 Palabras escritas       2.200
-📖 Lectura estimada        11 min
-🔥 Racha actual            4 días
-🏆 Mejor racha             4 días
-📅 Objetivo de 2026        4 / 365 artículos
+📚 Artículos publicados    5
+📝 Palabras escritas       2.510
+📖 Lectura estimada        13 min
+🔥 Racha actual            5 días
+🏆 Mejor racha             5 días
+📅 Objetivo de 2026        5 / 365 artículos
 
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1,1%
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1,4%
 
 Artículos por categoría
 
 Hack              1  ███████████████
-Bitcoin           0
+Bitcoin           1  ███████████████
 Nostr             1  ███████████████
 Privacidad        1  ███████████████
 Linux             0
