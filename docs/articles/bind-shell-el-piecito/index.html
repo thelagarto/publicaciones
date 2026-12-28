@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bind shell, el piecito</title>
+<link rel="stylesheet" href="../../css/style.css"><link rel="canonical" href="https://thelagarto.github.io/publicaciones/articles/bind-shell-el-piecito/">
+<meta property="og:type" content="article"><meta property="og:url" content="https://thelagarto.github.io/publicaciones/articles/bind-shell-el-piecito/">
+<meta property="og:title" content="Bind shell, el piecito"><meta property="og:description" content="Te explico que es un bind shell y porque deberias mirar ahora tu pc">
+<meta property="og:image" content="https://thelagarto.github.io/publicaciones/images/bind-shell-el-piecito.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="revision" content="8ada67726a3e15c05c55e6ca6d0a069fa0f859867c8aafe70dc5a60f29fd8a0b">
+<main><nav><a href="../../">← Publicaciones</a> · <a href="../../rss.xml">RSS</a></nav>
+<article><p>2026-12-28 · hack</p><h1>Bind shell, el piecito</h1>
+<img src="../../images/bind-shell-el-piecito.png" alt="Bind shell, el piecito">
+<h1>Bind shell, el piecito</h1>
+<p>Imagina que tu PC, el PC de tu nodo Bitcoin o el server de tu empresa es "tu casa"</p>
+<p>a nadie le gusta que miren a travEs de la ventana y espiEn lo que sucede dentro</p>
+<p>imagina que el atacante ademAs de mirar puede abrir cajones y ver todo lo que contienen,</p>
+<p>incluso leer documentos, revisar y hacer copias de todo</p>
+<p>quE horror</p>
+<h2>Te voy a explicar cOmo funciona el mEtodo "Bind Shell"</h2>
+<p>y cOmo evitar que el espIa use este mEtodo para "entrar como Pancho por su casa" y hacer lo que se le dE la gana</p>
+<p>ahI va, IlustraciOn simplificada del mEtodo</p>
+<p>el atacante accede con privilegios mInimos,</p>
+<p>software desactualizado,</p>
+<p>un archivo que alguien abriO,</p>
+<p>una contraseña dEbil, etc</p>
+<p>se arma un listener con herramientas mInimas que ya estAn en tu PC, y se abre un acceso,</p>
+<p>cOmo una puerta que mantiene abierta con el piecito</p>
+<p>El listener ya estA listo para responder a lo que el atacante pregunte desde afuera</p>
+<p>el atacante desde afuera lanza otro comando para conectar con el listener</p>
+<p>a travEs de esa rendija abierta</p>
+<p>la conexiOn se establece,</p>
+<p>la PC del atacante ahora puede ejecutar comandos cOmo si estuviese sentado delante del PC de la vIctima</p>
+<h2>no te asustes, esto tiene soluciOn,</h2>
+<p>un firewall impedirA que el atacante pueda enviar comandos aunque le puerta estE abierta pero</p>
+<p>Windows suele bloquear data a lo loco y sin sentido y muchas instalaciones de Linux vienen con ufw desactivado.</p>
+<p>por eso es importante que el firewall estE funcionando bien configurado</p>
+<p>deja fluir el trAfico de informaciOn desde tu PC hacia afuera de forma "relajada" pero controlada, (tambiEn para evitar el Reverse shell :P )</p>
+<p>y cuando ve que entra informaciOn desde afuera hacia adentro, la examina y la bloquea si es necesario</p>
+<p>porque es normal ver informaciOn que va de nuestra PC hacia afuera y es lOgico que el server al que nos conectamos responda,</p>
+<p>es una conversaciOn entre PCs</p>
+<p>pero lo que no es normal es que "el server de afuera haga las preguntas y dE Ordenes"</p>
+<p>las peores cosas suceden no porque el hacker sea muy malo y estE muy entrenado,</p>
+<p>sino porque nadie nos dijo que habIa que vigilar las puertas y verificar quE pasa por ahI.</p>
+<p>Quieres tener la PC encendida sin preocupaciones? </p>
+<p>escribime "firewall" </p>
+<p>te paso el comando para revisar tu firewall, si tienes puertos abiertos escuchando </p>
+<p>y cOmo dejarlo bloqueado en Linux y Windows</p>
+<hr />
+<p>Nunca te pedirE claves, nunca des tus claves.</p>
+<p>Fer.-</p>
+<p>Pd1 Prefiero el contacto por Nostr 
+Pd2 No uso acentos desde el 1999</p></article></main></html>

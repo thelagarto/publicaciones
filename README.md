@@ -4,22 +4,22 @@
 ```text
 Estadísticas de publicación
 
-📚 Artículos publicados    5
-📝 Palabras escritas       2.510
-📖 Lectura estimada        13 min
-🔥 Racha actual            5 días
+📚 Artículos publicados    6
+📝 Palabras escritas       2.939
+📖 Lectura estimada        15 min
+🔥 Racha actual            1 día
 🏆 Mejor racha             5 días
-📅 Objetivo de 2026        5 / 365 artículos
+📅 Objetivo de 2026        6 / 365 artículos
 
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1,4%
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1,6%
 
 Artículos por categoría
 
-Hack              1  ███████████████
-Bitcoin           1  ███████████████
-Nostr             1  ███████████████
-Privacidad        1  ███████████████
+Hack              2  ███████████████
+Bitcoin           1  ████████
+Nostr             1  ████████
+Privacidad        1  ████████
 Linux             0
-Think             1  ███████████████
+Think             1  ████████
 ```
 <!-- /posse:stats -->
